@@ -1,0 +1,5 @@
+on post-fs
+	insmod /odm/lib/modules/sprd_vdsp.ko
+	trigger sprd-flash-ko
+
+

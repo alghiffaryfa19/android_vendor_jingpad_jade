@@ -1,0 +1,25 @@
+on post-fs
+    insmod /odm/lib/modules/sprd_sensor.ko
+    insmod /odm/lib/modules/sprd_flash_drv.ko
+    insmod /odm/lib/modules/sprd_camera.ko
+    insmod /odm/lib/modules/sprd_cpp.ko
+    insmod /odm/lib/modules/mmdvfs.ko
+    insmod /odm/lib/modules/sprd_fd.ko
+    trigger sprd-flash-ko
+
+on factorytest
+    insmod /odm/lib/modules/sprd_sensor.ko
+    insmod /odm/lib/modules/sprd_flash_drv.ko
+    insmod /odm/lib/modules/sprd_camera.ko
+    insmod /odm/lib/modules/sprd_cpp.ko
+    insmod /odm/lib/modules/mmdvfs.ko
+    insmod /odm/lib/modules/sprd_fd.ko
+    trigger sprd-flash-ko
+
+on cali-fs
+    insmod /odm/lib/modules/sprd_sensor.ko
+    insmod /odm/lib/modules/sprd_flash_drv.ko
+    insmod /odm/lib/modules/sprd_camera.ko
+    insmod /odm/lib/modules/sprd_cpp.ko
+    insmod /odm/lib/modules/mmdvfs.ko
+    trigger sprd-flash-ko
